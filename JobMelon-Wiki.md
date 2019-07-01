@@ -55,3 +55,4 @@ The below screenshots detail our Terms of Use and Service as well as our Privacy
 ![Privacy](https://github.com/uh-watermelons/jobmelon/blob/master/images/privacy.png)
 
 ## Release License
+Please see our release license here: [License](https://github.com/uh-watermelons/jobmelon/blob/master/LICENSE)
