@@ -45,6 +45,10 @@ JobMelon is a simple, easy to use web application for posting jobs and finding j
 ![Job Detailed](https://github.com/uh-watermelons/jobmelon/blob/master/images/jobdetailed.png)
 ![Message](https://github.com/uh-watermelons/jobmelon/blob/master/images/message.png)
 
+#### Logging out
+- After you're done with using the application, click the "Log out" button to ensure your account security
+  - Note: Your session will automatically timeout after 1 hour security purposes
+
 ## Security Notes and Disclaimers
 The tools and software used in this application may become deprecated overtime at which time JobMelon will send out notifications and patch vulnerabilities/update the application as necessary to prevent exploitation of vulnerabilities. 
 
